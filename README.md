@@ -1,56 +1,22 @@
-# Welcome to your Expo app 👋
+# Sensitive — paquete de planificación para Cursor
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+Versión 1.0 · 29 noviembre 2026 · Documentación de diseño, no aplicación compilada.
 
-## Get started
+## Inicio
+1. Extrae este ZIP en una carpeta de trabajo y abre esa carpeta en Cursor (incluye archivos ocultos).
+2. Lee `AGENTS.md`, `docs/01-producto.md` y `docs/02-entorno.md`.
+3. Abre Agent en Cursor y pega el prompt inicial de `docs/06-agentes.md`.
+4. Ejecuta una fase por vez; conserva este paquete en Git. El agente actualizará `docs/STATUS.md`.
+5. No publiques ni compiles con credenciales de producción sin revisar los puntos de control.
 
-1. Install dependencies
+## Índice
+- 01 Producto y alcance
+- 02 Entorno Windows, Android e iOS
+- 03 Arquitectura y contratos
+- 04 Diseño y accesibilidad
+- 05 Calidad, seguridad y distribución
+- 06 Agentes, prompts y backlog
+- 07 Referencias
+- STATUS: estado inicial y evidencias
 
-   ```bash
-   npm install
-   ```
-
-2. Start the app
-
-   ```bash
-   npx expo start
-   ```
-
-In the output, you'll find options to open the app in a
-
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
-
-You can start developing by editing the files inside the **src/app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
-
-## Get a fresh project
-
-When you're ready, run:
-
-```bash
-npm run reset-project
-```
-
-This command will move the starter code to the **example** directory and create a blank **src/app** directory where you can start developing.
-
-### Other setup steps
-
-- To set up ESLint for linting, run `npx expo lint`, or follow our guide on ["Using ESLint and Prettier"](https://docs.expo.dev/guides/using-eslint/)
-- If you'd like to set up unit testing, follow our guide on ["Unit Testing with Jest"](https://docs.expo.dev/develop/unit-testing/)
-- Learn more about the TypeScript setup in this template in our guide on ["Using TypeScript"](https://docs.expo.dev/guides/typescript/)
-
-## Learn more
-
-To learn more about developing your project with Expo, look at the following resources:
-
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
-
-## Join the community
-
-Join our community of developers creating universal apps.
-
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+La decisión inicial es una aplicación local de demostración háptica general, con interfaz de patrones breves y previsualización visual; no se presupone que un teléfono sea apto como dispositivo íntimo. No se ha compilado ni probado código. La finalidad íntima originalmente planteada requiere evaluación específica de seguridad y distribución antes de convertirla en producto.

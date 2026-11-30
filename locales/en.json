@@ -1,0 +1,5 @@
+{
+  "ios": {
+    "NSFaceIDUsageDescription": "sensitive asks for the system unlock to hide your preview. It does not store biometric data."
+  }
+}

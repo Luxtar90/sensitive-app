@@ -1,0 +1,5 @@
+{
+  "ios": {
+    "NSFaceIDUsageDescription": "sensitive pide el desbloqueo del sistema para ocultar tu muestra. No guarda datos biométricos."
+  }
+}

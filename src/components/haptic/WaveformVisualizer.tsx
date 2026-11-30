@@ -1,0 +1,1 @@
+export { WaveformSvg as WaveformVisualizer, type WaveformVisualizerProps } from '@/components/haptic/WaveformSvg';
